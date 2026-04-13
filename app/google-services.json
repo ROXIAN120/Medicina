@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702242158342",
+    "project_id": "medicina-upds",
+    "storage_bucket": "medicina-upds.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702242158342:android:765e4f157500f3ea965087",
+        "android_client_info": {
+          "package_name": "com.example.sensordetemperatura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBalXHqHZS9QCwV74Rq1fS8txfqlj6pS4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
